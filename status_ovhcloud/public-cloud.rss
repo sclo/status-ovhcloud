@@ -4,7 +4,7 @@
     <title>Public Cloud Status - Incident History</title>
     <link>https://public-cloud.status-ovhcloud.com</link>
     <description>Statuspage</description>
-    <pubDate>Tue, 08 Dec 2026 01:14:15 +0000</pubDate>
+    <pubDate>Tue, 08 Dec 2026 15:54:20 +0000</pubDate>
     <item>
       <title>[VA][Containers &amp; Orchestration] - Managed Private Registry maintenance notification</title>
       <description>
@@ -69,10 +69,19 @@
       <guid>https://public-cloud.status-ovhcloud.com/incidents/vq9kpf4fmxzr</guid>
     </item>
     <item>
+      <title>[Global][Storage] - Block Storage maintenance notification</title>
+      <description>
+&lt;p&gt; &lt;small&gt;Dec &lt;var data-var=&apos;date&apos;&gt; 8&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;15:54&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Completed&lt;/strong&gt; - The scheduled maintenance has been completed. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var=&apos;date&apos;&gt; 7&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;07:00&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;In progress&lt;/strong&gt; - Scheduled maintenance is currently in progress. We will provide updates as necessary. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var=&apos;date&apos;&gt; 3&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;09:12&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - As part of our continuous improvement plan, maintenance is scheduled on our Block Storage offer.&lt;br /&gt;&lt;br /&gt;&lt;b&gt;Start time :&lt;/b&gt; 07/12/2026 07:00 UTC&lt;br /&gt;&lt;b&gt;End time :&lt;/b&gt; 08/12/2026 14:00 UTC&lt;br /&gt;&lt;br /&gt;List of concerned regions :&lt;br /&gt;- AP-SOUTH-MUM&lt;br /&gt;- BHS3&lt;br /&gt;- BHS5&lt;br /&gt;- DE1&lt;br /&gt;- EU-SOUTH-MIL-A&lt;br /&gt;- EU-SOUTH-MIL-B&lt;br /&gt;- EU-SOUTH-MIL-C&lt;br /&gt;- EU-WEST-PAR-A&lt;br /&gt;- EU-WEST-PAR-B&lt;br /&gt;- EU-WEST-PAR-C&lt;br /&gt;- GRA1&lt;br /&gt;- GRA3&lt;br /&gt;- GRA5&lt;br /&gt;- GRA7&lt;br /&gt;- GRA9&lt;br /&gt;- GRA11&lt;br /&gt;- RBX-A&lt;br /&gt;- SBG5&lt;br /&gt;- SGP1&lt;br /&gt;- SYD1&lt;br /&gt;- UK1&lt;br /&gt;- US-EAST-VA&lt;br /&gt;- US-WEST-OR&lt;br /&gt;- WAW1&lt;br /&gt;&lt;br /&gt;&lt;b&gt;Service impact :&lt;/b&gt; No service impact is expected. However, a temporary degradation of performance may occur during the maintenance window.&lt;br /&gt;&lt;br /&gt;&lt;b&gt;Service improvement :&lt;/b&gt; As part of our continuous improvement policy, we will be upgrading the software of our Block Storage infrastructure.&lt;br /&gt;&lt;br /&gt;Thank you for your understanding. &lt;/p&gt;      </description>
+      <pubDate>Tue, 08 Dec 2026 15:54:20 +0000</pubDate>
+      <maintenanceEndDate>Tue, 08 Dec 2026 14:00:00 +0000</maintenanceEndDate>
+      <link>https://public-cloud.status-ovhcloud.com/incidents/k2cmnmr2psp2</link>
+      <guid>https://public-cloud.status-ovhcloud.com/incidents/k2cmnmr2psp2</guid>
+    </item>
+    <item>
       <title>[AP-SOUTH-MUM/BHS/DE/EU-WEST-PAR/EU-SOUTH-MIL][Containers &amp; Orchestration] - Managed Private Registry maintenance notification</title>
       <description>
-&lt;p&gt;&lt;strong&gt;THIS IS A SCHEDULED EVENT Dec &lt;var data-var=&apos;date&apos;&gt;8&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;07:30&lt;/var&gt; - &lt;var data-var=&apos;time&apos;&gt;16:00&lt;/var&gt; UTC&lt;/strong&gt;&lt;/p&gt; &lt;p&gt; &lt;small&gt;Oct &lt;var data-var=&apos;date&apos;&gt;15&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;11:41&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - As part of our continuous improvement plan, maintenance is scheduled on our Managed Private Registry offer.&lt;br /&gt;&lt;br /&gt;&lt;b&gt;Start time :&lt;/b&gt; 08/12/2026 07:30 UTC&lt;br /&gt;&lt;b&gt;End time :&lt;/b&gt; 08/12/2026 16:00 UTC&lt;br /&gt;&lt;br /&gt;&lt;b&gt;Service impact :&lt;/b&gt; During the upgrade of each registry, the registry will be set in read-only mode for less than 10 minutes. During this time, pulling images will remain available, but pushing images and any other write operations will not be possible. Each registry is upgraded individually within the maintenance window.&lt;br /&gt;&lt;br /&gt;&lt;b&gt;Service improvement :&lt;/b&gt; As part of our continuous improvement policy, we are rolling out an upgrade of our Managed Private Registry offer.&lt;br /&gt;&lt;br /&gt;Thank you for your understanding. &lt;/p&gt;      </description>
-      <pubDate>Tue, 08 Dec 2026 07:30:00 +0000</pubDate>
+&lt;p&gt; &lt;small&gt;Dec &lt;var data-var=&apos;date&apos;&gt; 8&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;07:30&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;In progress&lt;/strong&gt; - Scheduled maintenance is currently in progress. We will provide updates as necessary. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Oct &lt;var data-var=&apos;date&apos;&gt;15&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;11:41&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - As part of our continuous improvement plan, maintenance is scheduled on our Managed Private Registry offer.&lt;br /&gt;&lt;br /&gt;&lt;b&gt;Start time :&lt;/b&gt; 08/12/2026 07:30 UTC&lt;br /&gt;&lt;b&gt;End time :&lt;/b&gt; 08/12/2026 16:00 UTC&lt;br /&gt;&lt;br /&gt;&lt;b&gt;Service impact :&lt;/b&gt; During the upgrade of each registry, the registry will be set in read-only mode for less than 10 minutes. During this time, pulling images will remain available, but pushing images and any other write operations will not be possible. Each registry is upgraded individually within the maintenance window.&lt;br /&gt;&lt;br /&gt;&lt;b&gt;Service improvement :&lt;/b&gt; As part of our continuous improvement policy, we are rolling out an upgrade of our Managed Private Registry offer.&lt;br /&gt;&lt;br /&gt;Thank you for your understanding. &lt;/p&gt;      </description>
+      <pubDate>Tue, 08 Dec 2026 07:30:08 +0000</pubDate>
       <maintenanceEndDate>Tue, 08 Dec 2026 16:00:00 +0000</maintenanceEndDate>
       <link>https://public-cloud.status-ovhcloud.com/incidents/8lcxfn7k3mny</link>
       <guid>https://public-cloud.status-ovhcloud.com/incidents/8lcxfn7k3mny</guid>
@@ -109,15 +118,6 @@
       <maintenanceEndDate>Mon, 07 Dec 2026 16:00:00 +0000</maintenanceEndDate>
       <link>https://public-cloud.status-ovhcloud.com/incidents/0188f6vtb8s3</link>
       <guid>https://public-cloud.status-ovhcloud.com/incidents/0188f6vtb8s3</guid>
-    </item>
-    <item>
-      <title>[Global][Storage] - Block Storage maintenance notification</title>
-      <description>
-&lt;p&gt; &lt;small&gt;Dec &lt;var data-var=&apos;date&apos;&gt; 7&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;07:00&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;In progress&lt;/strong&gt; - Scheduled maintenance is currently in progress. We will provide updates as necessary. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var=&apos;date&apos;&gt; 3&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;09:12&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - As part of our continuous improvement plan, maintenance is scheduled on our Block Storage offer.&lt;br /&gt;&lt;br /&gt;&lt;b&gt;Start time :&lt;/b&gt; 07/12/2026 07:00 UTC&lt;br /&gt;&lt;b&gt;End time :&lt;/b&gt; 08/12/2026 14:00 UTC&lt;br /&gt;&lt;br /&gt;List of concerned regions :&lt;br /&gt;- AP-SOUTH-MUM&lt;br /&gt;- BHS3&lt;br /&gt;- BHS5&lt;br /&gt;- DE1&lt;br /&gt;- EU-SOUTH-MIL-A&lt;br /&gt;- EU-SOUTH-MIL-B&lt;br /&gt;- EU-SOUTH-MIL-C&lt;br /&gt;- EU-WEST-PAR-A&lt;br /&gt;- EU-WEST-PAR-B&lt;br /&gt;- EU-WEST-PAR-C&lt;br /&gt;- GRA1&lt;br /&gt;- GRA3&lt;br /&gt;- GRA5&lt;br /&gt;- GRA7&lt;br /&gt;- GRA9&lt;br /&gt;- GRA11&lt;br /&gt;- RBX-A&lt;br /&gt;- SBG5&lt;br /&gt;- SGP1&lt;br /&gt;- SYD1&lt;br /&gt;- UK1&lt;br /&gt;- US-EAST-VA&lt;br /&gt;- US-WEST-OR&lt;br /&gt;- WAW1&lt;br /&gt;&lt;br /&gt;&lt;b&gt;Service impact :&lt;/b&gt; No service impact is expected. However, a temporary degradation of performance may occur during the maintenance window.&lt;br /&gt;&lt;br /&gt;&lt;b&gt;Service improvement :&lt;/b&gt; As part of our continuous improvement policy, we will be upgrading the software of our Block Storage infrastructure.&lt;br /&gt;&lt;br /&gt;Thank you for your understanding. &lt;/p&gt;      </description>
-      <pubDate>Mon, 07 Dec 2026 07:00:52 +0000</pubDate>
-      <maintenanceEndDate>Tue, 08 Dec 2026 14:00:00 +0000</maintenanceEndDate>
-      <link>https://public-cloud.status-ovhcloud.com/incidents/k2cmnmr2psp2</link>
-      <guid>https://public-cloud.status-ovhcloud.com/incidents/k2cmnmr2psp2</guid>
     </item>
     <item>
       <title>[SGP1/SYD1/WAW1][Containers &amp; Orchestration] - Managed Kubernetes Service maintenance notification</title>

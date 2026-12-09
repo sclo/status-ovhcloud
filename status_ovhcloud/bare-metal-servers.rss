@@ -4,7 +4,7 @@
     <title>Bare Metal Cloud Status - Incident History</title>
     <link>https://bare-metal-servers.status-ovhcloud.com</link>
     <description>Statuspage</description>
-    <pubDate>Wed, 09 Dec 2026 00:35:18 +0000</pubDate>
+    <pubDate>Wed, 09 Dec 2026 13:38:01 +0000</pubDate>
     <item>
       <title>[WAW1][Dedicated Servers] - Rack W01B14 maintenance notification</title>
       <description>
@@ -22,6 +22,15 @@
       <maintenanceEndDate>Tue, 12 Jan 2027 10:30:00 +0000</maintenanceEndDate>
       <link>https://bare-metal-servers.status-ovhcloud.com/incidents/mckjkhdk8t66</link>
       <guid>https://bare-metal-servers.status-ovhcloud.com/incidents/mckjkhdk8t66</guid>
+    </item>
+    <item>
+      <title>[EU/CA/US][Virtual Private Servers] - FreeBSD 14.3 image end of life maintenance notification</title>
+      <description>
+&lt;p&gt;&lt;strong&gt;THIS IS A SCHEDULED EVENT Jan &lt;var data-var=&apos;date&apos;&gt;11&lt;/var&gt;, &lt;var data-var=&apos;year&apos;&gt;2027&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;10:00&lt;/var&gt; - &lt;var data-var=&apos;time&apos;&gt;12:00&lt;/var&gt; UTC&lt;/strong&gt;&lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var=&apos;date&apos;&gt; 9&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;09:30&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - As part of our image end-of-life management process, the FreeBSD 14.3 image will be retired from our catalog.&lt;br /&gt;&lt;br /&gt;&lt;b&gt;Start time :&lt;/b&gt; 11/01/2027 10:00 UTC&lt;br /&gt;&lt;b&gt;End time :&lt;/b&gt; 11/01/2027 12:00 UTC&lt;br /&gt;&lt;b&gt;Service impact :&lt;/b&gt; Once this maintenance is complete, the FreeBSD 14.3 image will no longer be available for new instance creation or instance reinstallation.&lt;br /&gt;&lt;b&gt;Recommended actions for customers :&lt;/b&gt;&lt;br /&gt;- Update any Infrastructure-as-Code (IaC) templates, scripts or automation to reference a supported image version.&lt;br /&gt;- Use the recommended replacement image, FreeBSD 14.5, available in the catalogue.&lt;br /&gt;- Plan and test the migration of your infrastructure before 11/01/2027.&lt;br /&gt;&lt;b&gt;Service improvement :&lt;/b&gt; As part of our continuous improvement policy, we are retiring end-of-life images. Newer FreeBSD images are available in the catalog.&lt;br /&gt;&lt;br /&gt;Thank you for your understanding. &lt;/p&gt;      </description>
+      <pubDate>Mon, 11 Jan 2027 10:00:00 +0000</pubDate>
+      <maintenanceEndDate>Mon, 11 Jan 2027 12:00:00 +0000</maintenanceEndDate>
+      <link>https://bare-metal-servers.status-ovhcloud.com/incidents/r60mj17fp83g</link>
+      <guid>https://bare-metal-servers.status-ovhcloud.com/incidents/r60mj17fp83g</guid>
     </item>
     <item>
       <title>[RBX6][Dedicated Servers] - Rack 46E18  maintenance notification</title>
@@ -150,10 +159,18 @@
       <guid>https://bare-metal-servers.status-ovhcloud.com/incidents/8kbc365119b4</guid>
     </item>
     <item>
+      <title>[RBX4][Dedicated Servers] - Rows 54B/53B/52B Incident Notification</title>
+      <description>
+&lt;p&gt; &lt;small&gt;Dec &lt;var data-var=&apos;date&apos;&gt; 9&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;13:38&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Investigating&lt;/strong&gt; - We are currently experiencing an incident affecting our Dedicated Servers offering, which is causing temporary availability issues in Rows 54B/53B/52B.&lt;br /&gt;&lt;br /&gt;Please find the details of this incident below :&lt;br /&gt;&lt;br /&gt;&lt;b&gt;Start time :&lt;/b&gt; 09/12/2026 13:18 UTC&lt;br /&gt;&lt;b&gt;Impacted Service(s) :&lt;/b&gt; Some servers in the Rows 54B/53B/52B are temporarily unavailable.&lt;br /&gt;&lt;b&gt;Customers Impact :&lt;/b&gt; Customers are temporarily unable to access their servers located in the specified rows.&lt;br /&gt;&lt;b&gt;Ongoing Actions :&lt;/b&gt; Our teams are investigating to determine the origin of the incident to fix it.&lt;br /&gt;&lt;br /&gt;We will keep you updated on the progress and resolution.&lt;br /&gt;&lt;br /&gt;We apologize for any inconvenience caused and appreciate your understanding. &lt;/p&gt;      </description>
+      <pubDate>Wed, 09 Dec 2026 13:38:01 +0000</pubDate>
+      <link>https://bare-metal-servers.status-ovhcloud.com/incidents/fgxgz9b94tww</link>
+      <guid>https://bare-metal-servers.status-ovhcloud.com/incidents/fgxgz9b94tww</guid>
+    </item>
+    <item>
       <title>[RBX4][Dedicated Servers] - Servers relocation maintenance notification</title>
       <description>
-&lt;p&gt; &lt;small&gt;Dec &lt;var data-var=&apos;date&apos;&gt; 8&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;21:30&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;In progress&lt;/strong&gt; - Scheduled maintenance is currently in progress. We will provide updates as necessary. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Nov &lt;var data-var=&apos;date&apos;&gt;24&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;20:43&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - As part of our continuous improvement plan, we will be carrying out maintenance on our infrastructure.&lt;br /&gt;&lt;br /&gt;&lt;b&gt;Start time :&lt;/b&gt; 08/12/2026 21:30 UTC&lt;br /&gt;&lt;b&gt;End time :&lt;/b&gt; 09/12/2026 05:30 UTC&lt;br /&gt;&lt;br /&gt;&lt;b&gt;Service impact :&lt;/b&gt; During the maintenance window, the concerned servers will be gracefully shut down beforehand, then physically relocated before being restarted. Services hosted on these servers will be unavailable for the duration of the operation, then restored once the maintenance is complete.&lt;br /&gt;&lt;br /&gt;&lt;b&gt;Service improvement :&lt;/b&gt; As part of our continuous improvement policy, we are optimizing our infrastructure by relocating servers to new facilities.&lt;br /&gt;&lt;br /&gt;Thank you for your understanding. &lt;/p&gt;      </description>
-      <pubDate>Tue, 08 Dec 2026 21:30:07 +0000</pubDate>
+&lt;p&gt; &lt;small&gt;Dec &lt;var data-var=&apos;date&apos;&gt; 9&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;02:41&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Completed&lt;/strong&gt; - The scheduled maintenance has been completed. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var=&apos;date&apos;&gt; 8&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;21:30&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;In progress&lt;/strong&gt; - Scheduled maintenance is currently in progress. We will provide updates as necessary. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Nov &lt;var data-var=&apos;date&apos;&gt;24&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;20:43&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - As part of our continuous improvement plan, we will be carrying out maintenance on our infrastructure.&lt;br /&gt;&lt;br /&gt;&lt;b&gt;Start time :&lt;/b&gt; 08/12/2026 21:30 UTC&lt;br /&gt;&lt;b&gt;End time :&lt;/b&gt; 09/12/2026 05:30 UTC&lt;br /&gt;&lt;br /&gt;&lt;b&gt;Service impact :&lt;/b&gt; During the maintenance window, the concerned servers will be gracefully shut down beforehand, then physically relocated before being restarted. Services hosted on these servers will be unavailable for the duration of the operation, then restored once the maintenance is complete.&lt;br /&gt;&lt;br /&gt;&lt;b&gt;Service improvement :&lt;/b&gt; As part of our continuous improvement policy, we are optimizing our infrastructure by relocating servers to new facilities.&lt;br /&gt;&lt;br /&gt;Thank you for your understanding. &lt;/p&gt;      </description>
+      <pubDate>Wed, 09 Dec 2026 02:41:50 +0000</pubDate>
       <maintenanceEndDate>Wed, 09 Dec 2026 05:30:00 +0000</maintenanceEndDate>
       <link>https://bare-metal-servers.status-ovhcloud.com/incidents/m77tgsxqrctw</link>
       <guid>https://bare-metal-servers.status-ovhcloud.com/incidents/m77tgsxqrctw</guid>
@@ -208,24 +225,6 @@
       <pubDate>Mon, 07 Dec 2026 16:02:16 +0000</pubDate>
       <link>https://bare-metal-servers.status-ovhcloud.com/incidents/pt4pp9cvjxyx</link>
       <guid>https://bare-metal-servers.status-ovhcloud.com/incidents/pt4pp9cvjxyx</guid>
-    </item>
-    <item>
-      <title>[BHS][Storage and Backups] - NAS-HA maintenance notification</title>
-      <description>
-&lt;p&gt; &lt;small&gt;Dec &lt;var data-var=&apos;date&apos;&gt; 7&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;10:17&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Completed&lt;/strong&gt; - The scheduled maintenance has been completed. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var=&apos;date&apos;&gt; 7&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;08:00&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;In progress&lt;/strong&gt; - Scheduled maintenance is currently in progress. We will provide updates as necessary. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var=&apos;date&apos;&gt; 4&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;17:47&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - As part of our continuous improvement plan, maintenance is scheduled on our NAS-HA offer.&lt;br /&gt;&lt;br /&gt;&lt;b&gt;Start time :&lt;/b&gt; 07/12/2026 08:00 UTC&lt;br /&gt;&lt;b&gt;End time :&lt;/b&gt; 07/12/2026 10:00 UTC&lt;br /&gt;&lt;br /&gt;&lt;b&gt;Service impact :&lt;/b&gt; During this window, you will experience a brief service interruption lasting approximately 30 seconds. No action is required on your part, and full service will resume automatically right after.&lt;br /&gt;&lt;br /&gt;&lt;b&gt;Service improvement :&lt;/b&gt; As part of our continuous improvement policy, we will be performing maintenance on our NAS-HA infrastructure.&lt;br /&gt;&lt;br /&gt;Thank you for your understanding. &lt;/p&gt;      </description>
-      <pubDate>Mon, 07 Dec 2026 10:17:28 +0000</pubDate>
-      <maintenanceEndDate>Mon, 07 Dec 2026 10:00:00 +0000</maintenanceEndDate>
-      <link>https://bare-metal-servers.status-ovhcloud.com/incidents/g1296tj9l6xg</link>
-      <guid>https://bare-metal-servers.status-ovhcloud.com/incidents/g1296tj9l6xg</guid>
-    </item>
-    <item>
-      <title>[RBX4][Dedicated Servers] - Servers relocation maintenance notification</title>
-      <description>
-&lt;p&gt; &lt;small&gt;Dec &lt;var data-var=&apos;date&apos;&gt; 7&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;08:32&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Completed&lt;/strong&gt; - We are sorry to inform you that this maintenance has been cancelled and will be rescheduled for another time.&lt;br /&gt;&lt;br /&gt;We apologize for any inconvenience caused and appreciate your understanding. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var=&apos;date&apos;&gt; 6&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;21:30&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;In progress&lt;/strong&gt; - Scheduled maintenance is currently in progress. We will provide updates as necessary. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Nov &lt;var data-var=&apos;date&apos;&gt;24&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;20:21&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - As part of our continuous improvement plan, we will be carrying out maintenance on our infrastructure.&lt;br /&gt;&lt;br /&gt;&lt;b&gt;Start time :&lt;/b&gt; 06/12/2026 21:30 UTC&lt;br /&gt;&lt;b&gt;End time :&lt;/b&gt; 07/12/2026 05:30 UTC&lt;br /&gt;&lt;br /&gt;&lt;b&gt;Service impact :&lt;/b&gt; During the maintenance window, the concerned servers will be gracefully shut down beforehand, then physically relocated before being restarted. Services hosted on these servers will be unavailable for the duration of the operation, then restored once the maintenance is complete.&lt;br /&gt;&lt;br /&gt;&lt;b&gt;Service improvement :&lt;/b&gt; As part of our continuous improvement policy, we are optimizing our infrastructure by relocating servers to new facilities.&lt;br /&gt;&lt;br /&gt;Thank you for your understanding. &lt;/p&gt;      </description>
-      <pubDate>Mon, 07 Dec 2026 08:32:18 +0000</pubDate>
-      <maintenanceEndDate>Mon, 07 Dec 2026 05:30:00 +0000</maintenanceEndDate>
-      <link>https://bare-metal-servers.status-ovhcloud.com/incidents/qvn7sm0gp7wk</link>
-      <guid>https://bare-metal-servers.status-ovhcloud.com/incidents/qvn7sm0gp7wk</guid>
     </item>
   </channel>
 </rss>

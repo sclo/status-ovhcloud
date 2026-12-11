@@ -4,7 +4,7 @@
     <title>Public Cloud Status - Incident History</title>
     <link>https://public-cloud.status-ovhcloud.com</link>
     <description>Statuspage</description>
-    <pubDate>Thu, 10 Dec 2026 19:09:06 +0000</pubDate>
+    <pubDate>Fri, 11 Dec 2026 09:49:41 +0000</pubDate>
     <item>
       <title>[EU/CA/US][Compute] - FreeBSD 14.3 image end of life maintenance notification</title>
       <description>
@@ -58,6 +58,14 @@
       <maintenanceEndDate>Mon, 14 Dec 2026 16:00:00 +0000</maintenanceEndDate>
       <link>https://public-cloud.status-ovhcloud.com/incidents/b9b739jgzhzr</link>
       <guid>https://public-cloud.status-ovhcloud.com/incidents/b9b739jgzhzr</guid>
+    </item>
+    <item>
+      <title>[GRA2] Logs Data Platform incident notification</title>
+      <description>
+&lt;p&gt; &lt;small&gt;Dec &lt;var data-var=&apos;date&apos;&gt;11&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;07:05&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Resolved&lt;/strong&gt; - We would like to inform you that the incident affecting our Logs Data Platform offering in GRA2 has now been resolved.&lt;br /&gt;&lt;br /&gt;Please find the details of this incident below :&lt;br /&gt;&lt;br /&gt;&lt;b&gt;Start time :&lt;/b&gt; 10/12/2026 16:38 UTC&lt;br /&gt;&lt;b&gt;End time :&lt;/b&gt; 11/12/2026 03:00 UTC&lt;br /&gt;&lt;b&gt;Impacted Service(s) :&lt;/b&gt; The Logs Data Platform service was temporarily unavailable in GRA2.&lt;br /&gt;&lt;b&gt;Customers Impact :&lt;/b&gt; Customers were temporarily unable to send, search or access their logs.&lt;br /&gt;&lt;b&gt;Root Cause :&lt;/b&gt; This incident was caused by a software issue.&lt;br /&gt;&lt;br /&gt;We thank you for your understanding and patience throughout this incident. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var=&apos;date&apos;&gt;11&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;06:15&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Update&lt;/strong&gt; - Here is an update regarding the ongoing incident.&lt;br /&gt;&lt;br /&gt;&lt;b&gt;Update:&lt;/b&gt; The incident is still ongoing on the gra2.logs.ovh.com cluster. Logs are not lost, however, recently ingested logs may still appear with a delay in the API and Web UI.&lt;br /&gt;&lt;b&gt;Ongoing Actions:&lt;/b&gt; Our teams are actively working to restore normal service as quickly as possible.&lt;br /&gt;&lt;br /&gt;We will keep you updated on the progress and resolution. We apologize for any inconvenience caused and appreciate your understanding. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var=&apos;date&apos;&gt;10&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;23:06&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Identified&lt;/strong&gt; - We are currently experiencing an ongoing incident affecting our Logs Data Platform offer on gra2.logs.ovh.com.&lt;br /&gt;&lt;br /&gt;Here are some supplementary details :&lt;br /&gt;&lt;b&gt;Start time :&lt;/b&gt; 10/12/2026 16:38 &lt;br /&gt;&lt;b&gt;Impacted Service(s) :&lt;/b&gt; Logs Data Platform gra2.logs.ovh.com cluster only&lt;br /&gt;&lt;b&gt;Customers Impact :&lt;/b&gt; Logs Data Platform offer. Logs are not lost, all incoming logs are received. However, recent logs appear late in our API and Web UI.&lt;br /&gt;&lt;b&gt;Root Cause :&lt;/b&gt;This incident is caused by a software issue.&lt;br /&gt;&lt;b&gt;Ongoing Actions :&lt;/b&gt; The incident has been identified and our teams are mobilised to restore service as quickly as possible.&lt;br /&gt;&lt;br /&gt;We will keep you updated on the progress and resolution. &lt;/p&gt;      </description>
+      <pubDate>Fri, 11 Dec 2026 07:05:46 +0000</pubDate>
+      <link>https://public-cloud.status-ovhcloud.com/incidents/lpll57r83ry1</link>
+      <guid>https://public-cloud.status-ovhcloud.com/incidents/lpll57r83ry1</guid>
     </item>
     <item>
       <title>[MIA/NYC/DAL/CHI/BOS/SLC/STL/ATL][LocalZones] - Local Zones API maintenance notification</title>
@@ -212,14 +220,6 @@
       <pubDate>Mon, 30 Nov 2026 09:20:25 +0000</pubDate>
       <link>https://public-cloud.status-ovhcloud.com/incidents/66hzkwrqzjr2</link>
       <guid>https://public-cloud.status-ovhcloud.com/incidents/66hzkwrqzjr2</guid>
-    </item>
-    <item>
-      <title>[US-EAST-VA/US-WEST-OR/BHS5][Containers &amp; Orchestration] - Managed Kubernetes Service incident notification</title>
-      <description>
-&lt;p&gt; &lt;small&gt;Nov &lt;var data-var=&apos;date&apos;&gt;27&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;18:31&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Resolved&lt;/strong&gt; - We would like to inform you that the incident affecting our Managed Kubernetes Service offering has now been resolved.&lt;br /&gt;&lt;br /&gt;Please find the details of this incident below :&lt;br /&gt;&lt;br /&gt;&lt;b&gt;Start time :&lt;/b&gt; 25/11/2026 15:00 UTC&lt;br /&gt;&lt;b&gt;End time :&lt;/b&gt; 27/11/2026 18:00 UTC&lt;br /&gt;&lt;b&gt;Impacted Service(s) :&lt;/b&gt; Nodes created or updated to 1.36 in the US-EAST-VA1, US-WEST-OR1 and BHS5 regions were temporarily not operational.&lt;br /&gt;&lt;b&gt;Customers Impact :&lt;/b&gt; Customers were temporarily unable to use nodes newly created or updated in the specified regions.&lt;br /&gt;&lt;b&gt;Root Cause :&lt;/b&gt; This incident was caused by a software issue.&lt;br /&gt;&lt;br /&gt;We thank you for your understanding and patience throughout this incident. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Nov &lt;var data-var=&apos;date&apos;&gt;27&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;17:05&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Update&lt;/strong&gt; - Please find an update on this incident below:&lt;br /&gt;&lt;br /&gt;&lt;b&gt;Update:&lt;/b&gt; The fix is now being deployed across the affected regions.&lt;br /&gt;&lt;b&gt;Ongoing Actions:&lt;/b&gt; Our teams remain fully mobilised to restore service as quickly as possible.&lt;br /&gt;&lt;br /&gt;We will keep you updated on the progress and resolution.&lt;br /&gt;We apologize for any inconvenience caused and appreciate your understanding. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Nov &lt;var data-var=&apos;date&apos;&gt;27&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;16:56&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Identified&lt;/strong&gt; - We are currently experiencing an incident affecting our Managed Kubernetes Service offering in the US-EAST-VA1, US-WEST-OR1 and BHS5 regions. The root cause has been identified.&lt;br /&gt;&lt;br /&gt;Please find the details of this incident below :&lt;br /&gt;&lt;br /&gt;&lt;b&gt;Start time :&lt;/b&gt; 25/11/2026 15:00 UTC&lt;br /&gt;&lt;b&gt;Impacted Service(s) :&lt;/b&gt; Nodes created or updated to 1.36 in the specified regions are temporarily not operational.&lt;br /&gt;&lt;b&gt;Customers Impact :&lt;/b&gt; Customers are temporarily unable to use nodes newly created or updated in the specified regions.&lt;br /&gt;&lt;b&gt;Root Cause :&lt;/b&gt; This incident is caused by a software issue.&lt;br /&gt;&lt;b&gt;Ongoing Actions :&lt;/b&gt; A fix is being prepared and our teams are actively working to restore service as quickly as possible.&lt;br /&gt;&lt;br /&gt;We will keep you updated on the progress and resolution.&lt;br /&gt;We apologize for any inconvenience caused and appreciate your understanding. &lt;/p&gt;      </description>
-      <pubDate>Fri, 27 Nov 2026 18:31:43 +0000</pubDate>
-      <link>https://public-cloud.status-ovhcloud.com/incidents/0cdxfdqqcn05</link>
-      <guid>https://public-cloud.status-ovhcloud.com/incidents/0cdxfdqqcn05</guid>
     </item>
   </channel>
 </rss>

@@ -4,7 +4,7 @@
     <title>Public Cloud Status - Incident History</title>
     <link>https://public-cloud.status-ovhcloud.com</link>
     <description>Statuspage</description>
-    <pubDate>Thu, 24 Dec 2026 21:14:19 +0000</pubDate>
+    <pubDate>Fri, 25 Dec 2026 00:29:16 +0000</pubDate>
     <item>
       <title>[Global][Containers &amp; Orchestration] - Managed Kubernetes Service maintenance notification</title>
       <description>
@@ -40,6 +40,14 @@
       <maintenanceEndDate>Tue, 05 Jan 2027 11:00:00 +0000</maintenanceEndDate>
       <link>https://public-cloud.status-ovhcloud.com/incidents/lb90m4blxrs5</link>
       <guid>https://public-cloud.status-ovhcloud.com/incidents/lb90m4blxrs5</guid>
+    </item>
+    <item>
+      <title>[Global][Storage] - Instance Backup, Volume Backup incident notification</title>
+      <description>
+&lt;p&gt; &lt;small&gt;Dec &lt;var data-var=&apos;date&apos;&gt;24&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;23:41&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Resolved&lt;/strong&gt; - We would like to inform you that the incident affecting our Storage offering has now been resolved.&lt;br /&gt;&lt;br /&gt;Please find the details of this incident below :&lt;br /&gt;&lt;br /&gt;&lt;b&gt;Start time :&lt;/b&gt; 23/12/2026 16:40 UTC&lt;br /&gt;&lt;b&gt;End time :&lt;/b&gt; 24/12/2026 23:35 UTC&lt;br /&gt;&lt;b&gt;Impacted Service(s) :&lt;/b&gt; Some scheduled automatic backups of Public Cloud instances and volumes failed to run.&lt;br /&gt;&lt;b&gt;Customers Impact :&lt;/b&gt; Customers may have been missing recent automatic backups of their instances and volumes. Backups missed during the incident may not be caught up automatically. Running instances, volumes and existing backups remained unaffected.&lt;br /&gt;&lt;b&gt;Root Cause :&lt;/b&gt; A service disruption occurred due to an unexpected underlying infrastructure malfunction.&lt;br /&gt;&lt;br /&gt;We thank you for your understanding and patience throughout this incident. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var=&apos;date&apos;&gt;24&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;22:20&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Identified&lt;/strong&gt; - We are currently experiencing an incident affecting our Storage offering. The root cause has been identified.&lt;br /&gt;&lt;br /&gt;Please find the details of this incident below :&lt;br /&gt;&lt;br /&gt;&lt;b&gt;Start time :&lt;/b&gt; 23/12/2026 16:40 UTC&lt;br /&gt;&lt;b&gt;Impacted Service(s) :&lt;/b&gt; Some scheduled automatic backups of Public Cloud instances and volumes are failing to run.&lt;br /&gt;&lt;b&gt;Customers Impact :&lt;/b&gt; Customers may temporarily be missing recent automatic backups of their instances and volumes. Running instances, volumes and existing backups remain unaffected.&lt;br /&gt;&lt;b&gt;Root Cause :&lt;/b&gt; A service disruption occurred due to an unexpected underlying infrastructure malfunction.&lt;br /&gt;&lt;b&gt;Ongoing Actions :&lt;/b&gt; Our teams are actively working to restore service as quickly as possible. Backups missed during the incident may not be caught up automatically : customers who need a recent backup are advised to create one manually. There is no need to delete or recreate backup schedules.&lt;br /&gt;&lt;br /&gt;We will keep you updated on the progress and resolution.&lt;br /&gt;&lt;br /&gt;We apologize for any inconvenience caused and appreciate your understanding. &lt;/p&gt;      </description>
+      <pubDate>Thu, 24 Dec 2026 23:41:06 +0000</pubDate>
+      <link>https://public-cloud.status-ovhcloud.com/incidents/32djyq4s4prl</link>
+      <guid>https://public-cloud.status-ovhcloud.com/incidents/32djyq4s4prl</guid>
     </item>
     <item>
       <title>[EU-NORTH-LZ-HEL-A][LocalZones] - Object Storage incident notification</title>
@@ -209,15 +217,6 @@
       <pubDate>Mon, 07 Dec 2026 14:07:26 +0000</pubDate>
       <link>https://public-cloud.status-ovhcloud.com/incidents/dkjwc9t4gtvd</link>
       <guid>https://public-cloud.status-ovhcloud.com/incidents/dkjwc9t4gtvd</guid>
-    </item>
-    <item>
-      <title>[DEN/LAX/PHX/PAO/SEA][LocalZones] - Local Zones API maintenance notification</title>
-      <description>
-&lt;p&gt; &lt;small&gt;Dec &lt;var data-var=&apos;date&apos;&gt; 7&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;12:13&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Completed&lt;/strong&gt; - The scheduled maintenance has been completed. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var=&apos;date&apos;&gt; 7&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;08:00&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;In progress&lt;/strong&gt; - Scheduled maintenance is currently in progress. We will provide updates as necessary. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Nov &lt;var data-var=&apos;date&apos;&gt; 4&lt;/var&gt;, &lt;var data-var=&apos;time&apos;&gt;15:11&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - As part of our continuous improvement plan, maintenance is scheduled on our Public Cloud Local Zones offer.&lt;br /&gt;&lt;br /&gt;&lt;b&gt;Start time :&lt;/b&gt; 07/12/2026 08:00 UTC&lt;br /&gt;&lt;b&gt;End time :&lt;/b&gt; 07/12/2026 16:00 UTC&lt;br /&gt;&lt;br /&gt;&lt;b&gt;Service impact :&lt;/b&gt; During the maintenance window, API access for services hosted in the concerned Local Zones will be disabled. Management actions performed through the API will not be possible for the duration of the maintenance. Running instances and workloads will not be directly impacted.&lt;br /&gt;&lt;br /&gt;&lt;b&gt;Service improvement :&lt;/b&gt; As part of our continuous improvement policy, we are upgrading the databases and operating systems supporting our Local Zones infrastructure.&lt;br /&gt;&lt;br /&gt;Thank you for your understanding. &lt;/p&gt;      </description>
-      <pubDate>Mon, 07 Dec 2026 12:13:53 +0000</pubDate>
-      <maintenanceEndDate>Mon, 07 Dec 2026 16:00:00 +0000</maintenanceEndDate>
-      <link>https://public-cloud.status-ovhcloud.com/incidents/0188f6vtb8s3</link>
-      <guid>https://public-cloud.status-ovhcloud.com/incidents/0188f6vtb8s3</guid>
     </item>
   </channel>
 </rss>
